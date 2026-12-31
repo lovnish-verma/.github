@@ -2,11 +2,16 @@
 
 <div align="center">
 
+<!-- 🎥 My YouTube Channel -->
+<a href="https://www.youtube.com/@lovnishverma" target="_blank">
+  <img src="https://img.shields.io/badge/YouTube-%40LovnishVerma-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=FF0000" alt="YouTube Channel" />
+</a>
+
 <!-- Animated Header -->
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:0A66C2&height=300&section=header&text=Software%20Developer%20%7C%20AI-ML%20Engineer&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Intelligent%20Systems%20and%20Transforming%20Ideas%20into%20Digital%20Reality&descAlign=center&descAlignY=60)
 
 <!-- Animated Header -->
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=4000&pause=1000&color=00D9FF&background=0D111700&center=true&vCenter=true&width=1000&height=100&lines=👋+Welcome+to+Lovnish+Verma's+GitHub+Profile;🚀+Software+Developer+%7C+AI%2FML+Engineer;💡+Building+Intelligent+Systems+%26+Solutions)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=4000&pause=1000&color=00D9FF&background=0D111700&center=true&vCenter=true&width=1000&height=100&lines=👋+Welcome+to+Lovnish+Verma's+GitHub+Profile;🚀+System+Engineer+%40+IIT+Ropar;💡+Building+Intelligent+Systems+%26+Solutions)
 
 <!-- Dynamic Typing Animation -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&width=900&height=120&lines=🚀+Full-Stack+Developer+%7C+AI%2FML+Engineer;🤖+Building+Intelligent+Systems;📊+Transforming+Data+into+Insights;☁️+Cloud+%26+DevOps+Enthusiast)](https://git.io/typing-svg)
@@ -26,6 +31,10 @@
   <a href="https://huggingface.co/LovnishVerma">
     <img src="https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=for-the-badge&labelColor=FFD21E&color=FF6B35" alt="Hugging Face" />
   </a>
+  <a href="https://www.kaggle.com/princelv84">
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+</a>
+  
 </p>
 
 <!-- Profile Views Counter -->
@@ -46,17 +55,17 @@
 
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> About Me
 
-> ### **🎯 Passionate Software Developer & AI/ML Project Engineer**  
-> **📍 Currently at [NIELIT Chandigarh](https://nielit.gov.in/chandigarh/index.php)**
+> ### **🎯 Passionate System Engineer & AI/ML Developer**  
+> **📍 Currently at [IIT Ropar](https://www.iitrpr.ac.in/)**
 
-<img align="center" alt="Developer" width="300" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
+<img alt="Developer" width="300" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjZyc3dnczZnZWJ5Zmg4eHczcmlyb240ajJuNDFldThha29kNTNpeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/S9d8XB557e8phGLBVS/giphy.gif"/>
 
-I'm a **Full-Stack Developer** and **AI/ML Engineer** who specializes in creating **scalable web applications**, **intelligent systems**, and **data-driven solutions**. With expertise spanning from frontend frameworks to machine learning deployment, I bridge the gap between complex technical concepts and practical, user-friendly applications.
+I'm a **System Engineer at IIT Ropar** (previously Project Engineer, AI/ML, at NIELIT Ropar) who specializes in creating **scalable web applications**, **intelligent systems**, and **data-driven solutions**. With expertise spanning from frontend frameworks to machine learning deployment, I bridge the gap between complex technical concepts and practical, user-friendly applications.
 
 ### 🌟 **What Sets Me Apart**
 ```python
 lovnish = {
-    "role": "Software Developer & AI/ML Engineer",
+    "role": "System Engineer @ IIT Ropar",
     "location": "Chandigarh, India",
     "specialization": [
         "Full-Stack Development",
@@ -123,7 +132,7 @@ lovnish = {
 
 <div align="center">
 
-### 🧠 **AI/ML & Data Science**
+## 🐍 **AI/ML & Data Science**
 <p>
   <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" alt="AI/ML Core"/>
   <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
@@ -132,44 +141,57 @@ lovnish = {
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
   <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn"/>
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
 </p>
 
-### 💻 **Web Development**
+---
+
+## 💻 **Web Development**
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,django,flask,js,html,css,bootstrap" alt="Web Development"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,typescript,django,flask,fastapi,gradio,js,html,css,bootstrap,tailwind" alt="Web Development"/>
 </p>
 
-### 🗄️ **Databases & Storage**
+---
+
+## 🗄️ **Databases & Big Data**
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis" alt="Databases"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white" alt="Apache Spark"/>
+  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apache-hadoop&logoColor=black" alt="Hadoop"/>
 </p>
 
-### ☁️ **Cloud & DevOps**
+---
+
+## ☁️ **Cloud & DevOps**
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github" alt="Cloud & DevOps"/>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,git,github" alt="Cloud & DevOps"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
 </p>
 
-### 🔧 **Programming Languages**
+---
+
+## 🔧 **Programming Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,php,scala,java" alt="Programming Languages"/>
+  <img src="https://skillicons.dev/icons?i=cpp,c,java,python,php,scala" alt="Programming Languages"/>
   <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
 </p>
 
-### 🛠️ **Development Tools**
+---
+
+## 🛠️ **Development Tools**
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,pycharm,postman,figma" alt="Development Tools"/>
   <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" alt="Anaconda"/>
   <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=google-colab&logoColor=black" alt="Google Colab"/>
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
 </p>
-
 </div>
 
 ---
@@ -187,7 +209,7 @@ lovnish = {
 <tr>
 <td>
 
-• AI/ML projects at NIELIT  
+• Software systems at IIT Ropar  
 • Medical imaging solutions  
 • Scalable web applications  
 • Data visualization tools  
@@ -216,7 +238,7 @@ lovnish = {
 
 <div align="center">
 
-**💬 Ask me about**: `AI/ML` • `Data Science` • `Web Development` • `Cloud Computing` • `IoT` • `Blockchain` • `DevOps`
+**💬 Ask me about**: `AI/ML` • `Data Science` • `Web Development` • `Cloud Computing` • `IoT` • `Blockchain` • `Edge Computing`
 
 </div>
 
@@ -307,6 +329,7 @@ lovnish = {
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=FF0000)](https://www.youtube.com/@lovnishverma)
 [![X/Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=000000)](https://x.com/lovnishofficial)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F)](https://instagram.com/lovnishofficial)
+[![LeetCode](https://img.shields.io/badge/LeetCode-F79F1F?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/lovnishverma/)
 
 </td>
 </tr>
@@ -316,7 +339,7 @@ lovnish = {
 
 [![Buy Me A Coffee](https://img.shields.io/badge/☕%20Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black&labelColor=FFDD00)](https://buymeacoffee.com/lovnishverma)
 [![GitHub Sponsors](https://img.shields.io/badge/💖%20GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white&labelColor=EA4AAA)](https://github.com/sponsors/lovnishverma)
-[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=for-the-badge&labelColor=FFD21E)](https://huggingface.co/LovnishVerma)
+[![PayPal](https://img.shields.io/badge/💵%20PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white&labelColor=003087)](https://www.paypal.com/paypalme/princelv)
 
 </div>
 
